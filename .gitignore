@@ -1,0 +1,40 @@
+# Secrets — NEVER commit
+credentials.txt
+credentials.*
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*token*
+*secret*
+
+# System / editors
+.directory
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Node / extensions
+node_modules/
+*.log
+
+# Rust
+/target/
+/dist/
+
+# Caches and downloaded artifacts
+.cache/
+Downloads/
+*.tar.zst
+*.zip
+*.7z
