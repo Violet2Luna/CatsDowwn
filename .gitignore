@@ -1,40 +1,60 @@
-# Secrets — NEVER commit
-credentials.txt
-credentials.*
+# Secrets
 .env
 .env.*
 !.env.example
 *.pem
 *.key
-*token*
-*secret*
+id_rsa*
+id_ed25519*
+*.token
+secrets*
+credentials*
+cookies*.txt
+cookies.json
+config.local.*
 
-# System / editors
-.directory
-.DS_Store
-Thumbs.db
-*.swp
-.vscode/
-.idea/
-
-# Python
+# Caches, builds, environments
+.cache/
 __pycache__/
-*.py[cod]
+*.pyc
+node_modules/
 .venv/
 venv/
-*.egg-info/
-
-# Node / extensions
-node_modules/
+dist/
+build/
+target/
 *.log
+.DS_Store
+.idea/
+.vscode/
 
-# Rust
-/target/
-/dist/
-
-# Caches and downloaded artifacts
-.cache/
+# Downloaded / generated / personal content
 Downloads/
-*.tar.zst
+Descargas/
+downloads/
+output/
+outputs/
+tmp/
+temp/
+*.mp4
+*.mkv
+*.avi
+*.mp3
+*.flac
 *.zip
+*.rar
 *.7z
+*.iso
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+
+# Local SQLite history + Python misc
+*.db
+*.db-wal
+*.db-shm
+*.egg-info/
+*.py[cod]
+Thumbs.db
