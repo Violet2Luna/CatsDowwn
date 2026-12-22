@@ -48,6 +48,7 @@ temp/
 *.jpg
 *.jpeg
 *.png
+!docs/assets/*.png
 *.gif
 *.webp
 
