@@ -1,5 +1,6 @@
 """SQLite database handler for tracking downloaded images."""
 
+import json
 import logging
 import sqlite3
 from typing import Dict, List, Set
